@@ -31,7 +31,7 @@ You only need [Docker](https://docs.docker.com/get-docker/) installed.
 ### Option 1: Docker Run
 
 ```bash
-docker run -d -p 4000:4000 --name jwt-mock <username>/jwt-mock-server:latest
+docker run -d -p 4000:4000 --name jwt-mock uddhavkhekade/jwt-mock-server:latest
 ```
 
 With your own configuration (use this instead of the command above):
@@ -42,7 +42,7 @@ docker run -d -p 4000:4000 \
   -e JWT_SECRET=your-secret-key \
   -e REFRESH_SECRET=your-refresh-secret \
   -e ACCESS_EXPIRY=30m \
-  <username>/jwt-mock-server:latest
+  uddhavkhekade/jwt-mock-server:latest
 ```
 
 ### Option 2: Docker Compose
@@ -52,7 +52,7 @@ Create a `docker-compose.yml` file:
 ```yaml
 services:
   jwt-mock:
-    image: <username>/jwt-mock-server:latest
+    image: uddhavkhekade/jwt-mock-server:latest
     ports:
       - "4000:4000"
     environment:
@@ -142,7 +142,7 @@ docker compose down            # if started with Docker Compose
 
 ## 🔗 Links
 
-- [Docker Hub](https://hub.docker.com/r/<username>/jwt-mock-server)
+- [Docker Hub](https://hub.docker.com/r/uddhavkhekade/jwt-mock-server)
 
 ## 💬 Feedback
 
